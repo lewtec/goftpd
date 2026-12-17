@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/a-h/templ v0.3.1020
-	github.com/lewtec/lewkit v0.0.0-20261205213455-4524938a03de
+	github.com/lewtec/lewkit v0.0.0-20261216122621-f01be884f759
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	golang.org/x/text v0.44.0
 )
