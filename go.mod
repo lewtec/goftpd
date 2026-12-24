@@ -1,11 +1,11 @@
 module github.com/lucasew/goftpd
 
-go 1.27.0
+go 1.27.4
 
 require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/a-h/templ v0.3.1118
-	github.com/lewtec/lewkit v0.0.0-20261221172811-37f70db87f16
+	github.com/lewtec/lewkit v0.0.0-20261223220105-b305b6ce2e63
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	golang.org/x/text v0.44.0
 )
